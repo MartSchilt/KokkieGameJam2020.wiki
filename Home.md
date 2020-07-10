@@ -19,13 +19,13 @@ The game starts with an introduction. The player controls the dog and their owne
 
 
 
-### Assets
-## Man
+## Assets
+### Man
 Front / side / back (idle)
 Front / side / back (Movement anim)
 Front / side / back (Enraged/Pulling)
 
-## Dog
+### Dog
 Front / side / back (Idle)
 Front / side / back (Movement anim)
 Front / side / back (Distracted/Pulling)
