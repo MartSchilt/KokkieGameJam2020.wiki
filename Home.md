@@ -1,7 +1,7 @@
-# **GAME DESIGN DOCUMENT**
+# GAME DESIGN DOCUMENT
 
 ## Game objective
-The player controls a guide dog in a 2D top-down world. The dog guides a blind man. During the levels, there will be different obstacles that the player has to get past. These include things like road signs, stop lights, other traffic related stuff and things that distract the dog such as cats and other street beings. The game also features a map. This map will be visible whenever the player controls the dog.
+The player controls a guide dog in a 2D top-down world. The dog guides a blind man. During the levels, there will be different obstacles that the player has to get past. These include things like road signs, stop lights, other traffic-related stuff, and things that distract the dog such as cats and other street beings. The game also features a map. This map will be visible whenever the player controls the dog.
 ## Characters
 ### Man 
 The main character in our game is an old man ranging around the age of 70 years old. He is visually impaired and uses his guide dog to get around town. Because he is blind he cannot see, resulting in a black screen whenever you switch over to his view.
